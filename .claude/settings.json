@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": ["Bash(pytest:*)", "Bash(ruff:*)", "Bash(python -m evals.run_evals:*)", "Bash(git diff:*)", "Bash(git status:*)"],
+    "deny": ["Bash(git push:*)", "Read(./.env)"]
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write|MultiEdit",
+        "hooks": [{ "type": "command", "command": "ruff check --fix --quiet . ; ruff format --quiet ." }]
+      }
+    ],
+    "Stop": [
+      { "hooks": [{ "type": "command", "command": "bash .claude/hooks/quality-gate.sh" }] }
+    ]
+  }
+}
