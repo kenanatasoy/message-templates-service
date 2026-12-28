@@ -1,0 +1,21 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: templates
+      POSTGRES_PASSWORD: templates
+      POSTGRES_DB: templates
+    ports: ["5432:5432"]
+  api:
+    build: .
+    environment:
+      DATABASE_URL: postgresql+psycopg://templates:templates@db:5432/templates
+    ports: ["8000:8000"]
+    depends_on: [db]
+  mcp:
+    build: .
+    command: ["python", "-m", "app.mcp_server"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://templates:templates@db:5432/templates
+    ports: ["8001:8000"]
+    depends_on: [db]
