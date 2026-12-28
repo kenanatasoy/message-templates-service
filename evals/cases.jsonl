@@ -1,0 +1,20 @@
+{"id": "u01", "name": "order_shipped", "category": "UTILITY", "body": "Hi {{1}}, your order {{2}} has shipped and arrives soon.", "expect": []}
+{"id": "u02", "name": "appointment_reminder", "category": "UTILITY", "body": "Reminder: your appointment with {{1}} is on {{2}} at the main office.", "buttons": ["Confirm", "Reschedule"], "expect": []}
+{"id": "u03", "name": "payment_due", "category": "UTILITY", "body": "Your invoice {{1}} is due on {{3}}. Please pay on time.", "expect": ["placeholder_sequence"]}
+{"id": "u04", "name": "Payment_Due", "category": "UTILITY", "body": "Your invoice {{1}} is due tomorrow, thank you.", "expect": ["name_format"]}
+{"id": "u05", "name": "delivery_window", "category": "UTILITY", "body": "{{1}} your parcel will arrive between 9 and 12 today.", "expect": ["placeholder_edge"]}
+{"id": "u06", "name": "delivery_slot", "category": "UTILITY", "body": "Your parcel will arrive in this slot: {{1}}", "expect": ["placeholder_edge"]}
+{"id": "u07", "name": "two_values", "category": "UTILITY", "body": "Dear customer, the values {{1}} {{2}} were updated in your account today.", "expect": ["placeholder_adjacent"]}
+{"id": "u08", "name": "too_dense", "category": "UTILITY", "body": "Hi {{1}} {{2}} and {{3}} ok", "expect": ["placeholder_adjacent", "placeholder_density"]}
+{"id": "u09", "name": "lang_bad", "language": "english", "category": "UTILITY", "body": "Your ticket has been updated, check the app.", "expect": ["language_format"]}
+{"id": "u10", "name": "lang_region", "language": "pt_BR", "category": "UTILITY", "body": "Seu pedido {{1}} foi enviado e chega logo.", "expect": []}
+{"id": "u11", "name": "empty_body", "category": "UTILITY", "body": "   ", "expect": ["body_empty"]}
+{"id": "m01", "name": "winter_sale", "category": "MARKETING", "body": "Winter sale! Get {{1}} off everything this week at https://shop.example.com", "buttons": ["Shop now", "Stop promos"], "expect": []}
+{"id": "m02", "name": "four_buttons", "category": "MARKETING", "body": "Pick the offer you like most from the list below.", "buttons": ["A", "B", "C", "D"], "expect": ["too_many_buttons"]}
+{"id": "m03", "name": "dup_buttons", "category": "MARKETING", "body": "Would you like to hear about new offers from us?", "buttons": ["Yes", "YES"], "expect": ["duplicate_buttons"]}
+{"id": "m04", "name": "long_button", "category": "MARKETING", "body": "Tap below to see this week's best deals in your city.", "buttons": ["See all of this week's best deals"], "expect": ["button_text"]}
+{"id": "a01", "name": "login_code", "category": "AUTHENTICATION", "body": "Your verification code is {{1}}. Do not share it with anyone.", "expect": []}
+{"id": "a02", "name": "login_code_url", "category": "AUTHENTICATION", "body": "Your code is {{1}}. You can also log in at https://example.com today.", "expect": ["auth_no_urls"]}
+{"id": "a03", "name": "login_two_codes", "category": "AUTHENTICATION", "body": "Hello {{1}}, your one time code is {{2}} for this login.", "expect": ["auth_one_code"]}
+{"id": "a04", "name": "login_no_code", "category": "AUTHENTICATION", "body": "Your login was successful, welcome back to the app.", "expect": ["auth_one_code"]}
+{"id": "a05", "name": "login_code_repeat", "category": "AUTHENTICATION", "body": "Code {{1}} is your login code. Again: {{1}} is valid for 10 minutes.", "expect": []}
